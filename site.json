@@ -1,0 +1,13 @@
+{
+  "v": 1,
+  "kdf": {
+    "name": "PBKDF2",
+    "hash": "SHA-256",
+    "iterations": 600000,
+    "salt": "Al4mZP8MFm0kHO+QNjN6jA=="
+  },
+  "iv": "6CCMvgU8hDQbfNSe",
+  "bundle": "app.bin?171859e5",
+  "keyId": "fc8e7c9f",
+  "published": "2026-12-11T03:44:48.010Z"
+}
